@@ -1,4 +1,4 @@
-# Key interceptor - attched to /root
+# Key interceptor — attach under /root so HOOD's SubViewport does not eat F-keys first.
 extends Node
 
 var owner_node: Node
