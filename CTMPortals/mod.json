@@ -1,7 +1,7 @@
 {
   "id": "ctmportal",
   "name": "CTM Portals",
-  "version": "0.2.6",
+  "version": "1.0.1",
   "author": "CrypticTM",
   "description": "Placeable portals with link-and-walk travel, session save/load (max portals configurable), vehicle-aware warp, tint/energy options, key rebinds.",
   "entry": "main.gd",
