@@ -1,4 +1,4 @@
-# CTM Portals 1.0.1
+# CTM Portals 1.0.2
 
 Place, link, and walk through portals on the HOOD map. Tint, energy, and pulse options live under the Look tab. Keys can be rebound if they clash with other mods.
 
