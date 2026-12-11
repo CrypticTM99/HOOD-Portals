@@ -1,0 +1,16 @@
+{
+	"author": "CrypticTM",
+	"description": "Adds placeable portals you can travel through. Custom options. Key rebinds included.",
+	"enabled": true,
+	"entry": "main.gd",
+	"homepage": "",
+	"id": "ctmportal",
+	"name": "CTM Portals",
+	"permissions": [],
+	"tags": [
+		"Items",
+		"World"
+	],
+	"version": "1.0.2",
+	"workshop_id": 3852787188
+}
